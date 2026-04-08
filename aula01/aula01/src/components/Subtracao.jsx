@@ -1,0 +1,9 @@
+import React from 'react'
+
+const Subtracao = (props) => {
+  return (
+    <div>O resultado de {props.n1} - {props.n2} é {props.n1 - props.n2}</div>
+  )
+}
+
+export default Subtracao
